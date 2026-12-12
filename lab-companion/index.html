@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAB COMPANION</title>
+<meta name="description" content="College lab programs with source code you can view and copy.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header><div class="wrap"><a class="brand" href="./">LAB <b>COMPANION</b></a><nav><a href="admin.html">Admin</a></nav></div></header>
+<main class="wrap">
+  <section class="hero"><h1>Lab programs, ready to copy.</h1>
+  <p>Open a program, read the full source, copy it into your editor.</p>
+  <input id="q" class="search" type="search" placeholder="Search by number, title, keyword or language" aria-label="Search programs"></section>
+  <div id="banner" class="banner hidden">Preview mode: showing built-in data. Add your Supabase details in js/config.js to use the live database.</div>
+  <section id="grid" class="grid" aria-live="polite"><p class="empty">Loading programs…</p></section>
+</main>
+<dialog id="viewer"><div class="dh"><h3 id="vt"></h3><div class="row"><button id="vcopy" class="btn sm">Copy Program</button><button id="vclose" class="btn sm ghost">Close</button></div></div><pre><code id="vc" class="hljs"></code></pre></dialog>
+<div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/demo-data.js"></script><script src="js/common.js"></script><script src="js/app.js"></script>
+</body></html>

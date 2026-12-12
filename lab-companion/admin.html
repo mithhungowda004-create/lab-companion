@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · LAB COMPANION</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header><div class="wrap"><a class="brand" href="./">LAB <b>COMPANION</b></a><nav><a href="./">View site</a> <button id="out" class="btn sm ghost hidden">Sign out</button></nav></div></header>
+<main class="wrap">
+<div id="nolive" class="banner hidden">Admin needs the database. Add your Supabase details in js/config.js first (see README).</div>
+<section id="login" class="panel hidden" style="max-width:420px"><h2 style="margin-top:0">Admin sign in</h2>
+ <div class="f"><label for="em">Email</label><input id="em" type="email" autocomplete="username"></div>
+ <div class="f"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password"></div>
+ <button id="go" class="btn">Sign in</button><p id="lmsg" class="msg"></p></section>
+<div id="dash" class="hidden">
+ <section class="panel"><h2 id="ft" style="margin-top:0">Add program</h2>
+  <input type="hidden" id="f-id">
+  <div class="two f"><div class="f"><label for="f-num">Number</label><input id="f-num" type="number" min="1" max="999"></div>
+   <div class="f"><label for="f-title">Title</label><input id="f-title" type="text"></div>
+   <div class="f"><label for="f-lang">Language</label><input id="f-lang" type="text" value="C"></div></div>
+  <div class="f"><label for="f-desc">Short description</label><input id="f-desc" type="text"></div>
+  <div class="f"><label for="f-file">Upload a source file (fills the box below)</label><input id="f-file" type="file"></div>
+  <div class="f"><label for="f-code">Source code (paste here or replace)</label><textarea id="f-code" spellcheck="false"></textarea></div>
+  <div class="chk"><label><input type="checkbox" id="f-res"> Reserved (empty placeholder)</label><label><input type="checkbox" id="f-pub"> Published</label></div>
+  <div class="row"><button id="save" class="btn">Save program</button><button id="reset" class="btn ghost">Clear form</button></div><p id="msg" class="msg"></p></section>
+ <section class="panel"><h2 style="margin-top:0">All programs</h2><div class="tw"><table><thead><tr><th>No.</th><th>Title</th><th>Status</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</div></main>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/admin.js"></script>
+</body></html>
